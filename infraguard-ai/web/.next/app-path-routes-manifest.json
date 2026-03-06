@@ -1,0 +1,8 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/(dashboard)/electricity/page": "/electricity",
+  "/(dashboard)/roads/page": "/roads",
+  "/(dashboard)/users/page": "/users",
+  "/(dashboard)/work-orders/page": "/work-orders",
+  "/page": "/"
+}
